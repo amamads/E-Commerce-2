@@ -1,0 +1,374 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "iphone-13",
+      "title": "Apple iPhone 13",
+      "description": "128GB, Blue",
+      "price": 32000000,
+      "discount": 10,
+      "finalPrice": 28800000,
+      "rate": 4.6,
+      "rateCount": 120,
+      "brand": "Apple",
+      "status": "active",
+      "options": {
+        "colors": ["blue", "black", "white"],
+        "storage": ["128GB", "256GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?iphone,apple",
+        "https://source.unsplash.com/400x400/?iphone"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "samsung-galaxy-s21",
+      "title": "Samsung Galaxy S21",
+      "description": "256GB, Phantom Gray",
+      "price": 27000000,
+      "discount": 5,
+      "finalPrice": 25650000,
+      "rate": 4.4,
+      "rateCount": 95,
+      "brand": "Samsung",
+      "status": "active",
+      "options": {
+        "colors": ["gray", "white", "violet"],
+        "storage": ["128GB", "256GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?samsung,phone",
+        "https://source.unsplash.com/400x400/?samsung"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "xiaomi-12t",
+      "title": "Xiaomi 12T",
+      "description": "128GB, Blue",
+      "price": 22000000,
+      "discount": 0,
+      "finalPrice": 22000000,
+      "rate": 4.2,
+      "rateCount": 60,
+      "brand": "Xiaomi",
+      "status": "active",
+      "options": {
+        "colors": ["blue", "black"],
+        "storage": ["128GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?xiaomi,phone"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "oneplus-10",
+      "title": "OnePlus 10",
+      "description": "256GB, Green",
+      "price": 28000000,
+      "discount": 5,
+      "finalPrice": 26600000,
+      "rate": 4.3,
+      "rateCount": 80,
+      "brand": "OnePlus",
+      "status": "active",
+      "options": {
+        "colors": ["green", "black"],
+        "storage": ["128GB", "256GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?oneplus,phone"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "google-pixel-7",
+      "title": "Google Pixel 7",
+      "description": "128GB, White",
+      "price": 25000000,
+      "discount": 10,
+      "finalPrice": 22500000,
+      "rate": 4.5,
+      "rateCount": 70,
+      "brand": "Google",
+      "status": "active",
+      "options": {
+        "colors": ["white", "black"],
+        "storage": ["128GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?google,pixel",
+        "https://source.unsplash.com/400x400/?pixel,phone"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "samsung-galaxy-zfold",
+      "title": "Samsung Galaxy Z Fold",
+      "description": "512GB, Silver",
+      "price": 80000000,
+      "discount": 0,
+      "finalPrice": 80000000,
+      "rate": 4.7,
+      "rateCount": 30,
+      "brand": "Samsung",
+      "status": "active",
+      "options": {
+        "colors": ["silver", "black"],
+        "storage": ["512GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?samsung,foldable"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "iphone-12",
+      "title": "Apple iPhone 12",
+      "description": "64GB, Black",
+      "price": 25000000,
+      "discount": 0,
+      "finalPrice": 25000000,
+      "rate": 4.3,
+      "rateCount": 110,
+      "brand": "Apple",
+      "status": "active",
+      "options": {
+        "colors": ["black", "white"],
+        "storage": ["64GB", "128GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?iphone12,apple"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "xiaomi-redmi-note-11",
+      "title": "Xiaomi Redmi Note 11",
+      "description": "128GB, Black",
+      "price": 12000000,
+      "discount": 0,
+      "finalPrice": 12000000,
+      "rate": 4.0,
+      "rateCount": 50,
+      "brand": "Xiaomi",
+      "status": "active",
+      "options": {
+        "colors": ["black", "blue"],
+        "storage": ["128GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?redmi,phone"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "oneplus-nord-2",
+      "title": "OnePlus Nord 2",
+      "description": "128GB, Gray",
+      "price": 18000000,
+      "discount": 5,
+      "finalPrice": 17100000,
+      "rate": 4.1,
+      "rateCount": 40,
+      "brand": "OnePlus",
+      "status": "active",
+      "options": {
+        "colors": ["gray", "blue"],
+        "storage": ["128GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?oneplus,nord"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "google-pixel-6a",
+      "title": "Google Pixel 6a",
+      "description": "128GB, Black",
+      "price": 20000000,
+      "discount": 5,
+      "finalPrice": 19000000,
+      "rate": 4.4,
+      "rateCount": 65,
+      "brand": "Google",
+      "status": "active",
+      "options": {
+        "colors": ["black", "white"],
+        "storage": ["128GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?pixel6a,phone"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "samsung-galaxy-a52",
+      "title": "Samsung Galaxy A52",
+      "description": "128GB, Blue",
+      "price": 15000000,
+      "discount": 0,
+      "finalPrice": 15000000,
+      "rate": 4.2,
+      "rateCount": 45,
+      "brand": "Samsung",
+      "status": "active",
+      "options": {
+        "colors": ["blue", "black", "white"],
+        "storage": ["128GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?galaxy-a52"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "iphone-se",
+      "title": "Apple iPhone SE",
+      "description": "64GB, Red",
+      "price": 18000000,
+      "discount": 0,
+      "finalPrice": 18000000,
+      "rate": 4.0,
+      "rateCount": 30,
+      "brand": "Apple",
+      "status": "active",
+      "options": {
+        "colors": ["red", "white"],
+        "storage": ["64GB", "128GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?iphonese,apple"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "xiaomi-11t",
+      "title": "Xiaomi 11T",
+      "description": "128GB, Gray",
+      "price": 21000000,
+      "discount": 5,
+      "finalPrice": 19950000,
+      "rate": 4.3,
+      "rateCount": 55,
+      "brand": "Xiaomi",
+      "status": "active",
+      "options": {
+        "colors": ["gray", "blue"],
+        "storage": ["128GB", "256GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?xiaomi11t"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "oneplus-9",
+      "title": "OnePlus 9",
+      "description": "128GB, Blue",
+      "price": 24000000,
+      "discount": 0,
+      "finalPrice": 24000000,
+      "rate": 4.2,
+      "rateCount": 70,
+      "brand": "OnePlus",
+      "status": "active",
+      "options": {
+        "colors": ["blue", "black"],
+        "storage": ["128GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?oneplus9"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "google-pixel-7a",
+      "title": "Google Pixel 7a",
+      "description": "128GB, White",
+      "price": 23000000,
+      "discount": 5,
+      "finalPrice": 21850000,
+      "rate": 4.5,
+      "rateCount": 50,
+      "brand": "Google",
+      "status": "active",
+      "options": {
+        "colors": ["white", "black"],
+        "storage": ["128GB"]
+      },
+      "images": [
+        "https://source.unsplash.com/400x400/?pixel7a"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "mamad",
+      "email": "mamad@example.com",
+      "password": "123456",
+      "firstName": "Mamad",
+      "lastName": "Karimi",
+      "gender": "male",
+      "birthDate": "1995-05-12",
+      "maritalStatus": "single",
+      "phone": "+491234567890",
+      "role": "user"
+    },
+    {
+      "id": 2,
+      "username": "sara",
+      "email": "sara@example.com",
+      "password": "abcdef",
+      "firstName": "Sara",
+      "lastName": "Ahmadi",
+      "gender": "female",
+      "birthDate": "1998-11-23",
+      "maritalStatus": "married",
+      "phone": "+491112223334",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "username": "ali",
+      "email": "ali@example.com",
+      "password": "pass123",
+      "firstName": "Ali",
+      "lastName": "Hosseini",
+      "gender": "male",
+      "birthDate": "1990-03-15",
+      "maritalStatus": "married",
+      "phone": "+49122334455",
+      "role": "user"
+    },
+    {
+      "id": 4,
+      "username": "mina",
+      "email": "mina@example.com",
+      "password": "mina123",
+      "firstName": "Mina",
+      "lastName": "Ranjbar",
+      "gender": "female",
+      "birthDate": "1997-07-07",
+      "maritalStatus": "single",
+      "phone": "+49133445566",
+      "role": "user"
+    },
+    {
+      "id": 5,
+      "username": "reza",
+      "email": "reza@example.com",
+      "password": "reza789",
+      "firstName": "Reza",
+      "lastName": "Mohammadi",
+      "gender": "male",
+      "birthDate": "1992-12-30",
+      "maritalStatus": "single",
+      "phone": "+49144556677",
+      "role": "user"
+    }
+  ]
+}
