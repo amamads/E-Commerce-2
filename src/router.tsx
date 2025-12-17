@@ -10,10 +10,11 @@ export const ROUTES = {
         register: '/register'
     },
     main: {
-        PLP: '/plp',
-        PDP: '/pdp',
+        PLP: '/products',
+        PDP: '/products/:product-id',
         dashboard: '/dashboard',
         cart: '/cart',
+        toPDP: (id: number | string) => `/products/${id}`,
     }
 }
 

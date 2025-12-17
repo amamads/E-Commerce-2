@@ -1,11 +1,13 @@
 import { create } from 'zustand';
 import { persist } from "zustand/middleware";
 
-type CartStoreItem = { id: number, qty: number };
+export type CartStoreItem = { id: number, qty: number };
+
+type asd = Omit<CartStoreItem, 'qty'>
 type CartStoreState = {
     items: CartStoreItem[],
     totalPrice: number,
-    addItem: (data: CartStoreItem) => void,
+    addItem: (id: number) => void,
     removeItem: (id: number) => void,
     increaseQty: (id: number) => void,
     decreaseQty: (id: number) => void,
@@ -14,33 +16,35 @@ type CartStoreState = {
 
 export const useCartStore = create<CartStoreState>()(
     persist(
-        (set) => ({
+        (set, get) => ({
             items: [],
             totalPrice: 0,
-            addItem(data) {
-                set(state => ({ items: [...state.items as CartStoreItem[], data] }))
+            addItem(id) {
+                set(state => ({ items: [...state.items as CartStoreItem[], { id, qty: 1 }] }))
+                // set(state => ({ items: [...state.items as CartStoreItem[], data] }))
+                // console.log(id);
             },
             removeItem(id) {
                 set(state => ({ items: state.items?.filter(item => item.id !== id) }))
             },
             increaseQty(id) {
                 set(state => ({
-                    items: state.items?.map(item => {
-                        if (item.id !== id) return item;
-                        const cloneItem = item
-                        item.qty += 1
-                        return cloneItem
-                    })
+                    items: state.items?.map(item => (
+                        item.id === id
+                            ? { id, qty: item.qty + 1 }
+                            : item
+                    ))
                 }))
             },
             decreaseQty(id) {
                 set(state => ({
-                    items: state.items?.map(item => {
-                        if (item.id !== id) return item;
-                        const cloneItem = item
-                        item.qty -= 1
-                        return cloneItem
-                    })
+                    items: state.items
+                        ?.map(item => (
+                            item.id === id
+                                ? { id, qty: item.qty - 1 }
+                                : item
+                        ))
+                        .filter(item => item.qty > 0)
                 }))
             },
             cleareCart() {
@@ -51,12 +55,11 @@ export const useCartStore = create<CartStoreState>()(
             name: 'cart',
         }
     )
-)
-// increaseQty(id) {
-//     set(state => {
-//         // state.items?.find(item => item.id === id)?.qty += 1;
-//         const items = state.items;
-//         items?.find(item => item.id === id)?.qty += 1;
-//         return { items: items }
-//     })
-// },
+);
+export const selectItems = (s: any) => s.items
+export const selectTotalPrice = (s: any) => s.totalPrice
+export const selectAddItem = (s: any) => s.addItem
+export const selectRemoveItem = (s: any) => s.removeItem
+export const selectIncreaseQty = (s: any) => s.increaseQty
+export const selectDecreaseQty = (s: any) => s.decreaseQty
+export const selectCleareCart = (s: any) => s.cleareCart

@@ -1,5 +1,3 @@
-'use client'
-
 import { useEffect, useRef, useState } from 'react'
 
 import { eachMonthOfInterval, eachYearOfInterval, endOfYear, format, isAfter, isBefore, startOfYear } from 'date-fns'
@@ -11,70 +9,65 @@ import { Calendar } from '@/components/ui/calendar'
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from '@/components/ui/collapsible'
 import { ScrollArea } from '@/components/ui/scroll-area'
 
-const CalendarWithAdvanceSelectionDemo = () => {
-  const today = new Date()
-  const [month, setMonth] = useState(today)
-  const [date, setDate] = useState<Date | undefined>(today)
-  const [isYearView, setIsYearView] = useState(false)
-  const startDate = new Date(1980, 6)
-  const endDate = new Date(2030, 6)
+const CalendarWithSelection =
+  ({ defaultValue, onSelect }: { onSelect: any, defaultValue: Date | null }) => {
+    const today = new Date()
+    const [month, setMonth] = useState(today)
+    // const [date, setDate] = useState<Date | undefined>(today)
+    const [isYearView, setIsYearView] = useState(false)
+    const startDate = new Date(1980, 6)
+    const endDate = new Date(2027, 6)
 
-  const years = eachYearOfInterval({
-    start: startOfYear(startDate),
-    end: endOfYear(endDate)
-  })
+    const years = eachYearOfInterval({
+      start: startOfYear(startDate),
+      end: endOfYear(endDate)
+    })
 
-  return (
-    <div>
-      <Calendar
-        mode='single'
-        selected={date}
-        onSelect={setDate}
-        month={month}
-        onMonthChange={setMonth}
-        defaultMonth={new Date()}
-        startMonth={startDate}
-        endMonth={endDate}
-        className='overflow-hidden rounded-md border p-2'
-        classNames={{
-          month_caption: 'ml-2.5 mr-20 justify-start',
-          nav: 'flex absolute w-fit right-0 items-center'
-        }}
-        components={{
-          CaptionLabel: (props: CaptionLabelProps) => (
-            <CaptionLabel isYearView={isYearView} setIsYearView={setIsYearView} {...props} />
-          ),
-          MonthGrid: (props: MonthGridProps) => {
-            return (
-              <MonthGrid
-                className={props.className}
-                isYearView={isYearView}
-                setIsYearView={setIsYearView}
-                startDate={startDate}
-                endDate={endDate}
-                years={years}
-                currentYear={month.getFullYear()}
-                currentMonth={month.getMonth()}
-                onMonthSelect={(selectedMonth: Date) => {
-                  setMonth(selectedMonth)
-                  setIsYearView(false)
-                }}
-              >
-                {props.children}
-              </MonthGrid>
-            )
-          }
-        }}
-      />
-      <p className='text-muted-foreground mt-4 text-center text-xs' role='region'>
-        Calendar with advance selection{' '}
-        <a href='https://originui.com/calendar-date-picker' className='hover:text-primary underline' target='_blank'>
-          Origin UI
-        </a>
-      </p>
-    </div>
-  )
-}
+    return (
+      <div>
+        <Calendar
+          mode='single'
+          selected={defaultValue ?? undefined}
+          onSelect={onSelect}
+          month={month}
+          onMonthChange={setMonth}
+          defaultMonth={new Date()}
+          startMonth={startDate}
+          endMonth={endDate}
+          className='overflow-hidden rounded-md border p-2'
+          classNames={{
+            month_caption: 'ml-2.5 mr-20 justify-start',
+            nav: 'flex absolute w-fit right-0 items-center'
+          }}
+          components={{
+            CaptionLabel: (props: CaptionLabelProps) => (
+              <CaptionLabel isYearView={isYearView} setIsYearView={setIsYearView} {...props} />
+            ),
+            MonthGrid: (props: MonthGridProps) => {
+              return (
+                <MonthGrid
+                  className={props.className}
+                  isYearView={isYearView}
+                  setIsYearView={setIsYearView}
+                  startDate={startDate}
+                  endDate={endDate}
+                  years={years}
+                  currentYear={month.getFullYear()}
+                  currentMonth={month.getMonth()}
+                  onMonthSelect={(selectedMonth: Date) => {
+                    setMonth(selectedMonth)
+                    setIsYearView(false)
+                  }}
+                >
+                  {props.children}
+                </MonthGrid>
+              )
+            }
+          }}
+        />
+      </div>
+    )
+  }
 
 function MonthGrid({
   className,
@@ -214,4 +207,4 @@ function CollapsibleYear({ title, children, open }: { title: string; children: R
   )
 }
 
-export default CalendarWithAdvanceSelectionDemo
+export default CalendarWithSelection

@@ -5,7 +5,7 @@ import { useQuery } from "@tanstack/react-query";
 export default function useGetUsers() {
     return useQuery<User[]>({
         queryKey: ['users'],
-        queryFn: () => usersApi.get(''),
+        queryFn: async () => (await usersApi.get('')).data,
         staleTime: 5000
     })
 }

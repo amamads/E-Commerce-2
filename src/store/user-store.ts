@@ -1,21 +1,23 @@
+import type User from '@/types/user';
 import { create } from 'zustand';
 import { persist } from "zustand/middleware";
 
-type UserType = {
-    id: number,
-    username: string,
-    email: string,
-    firstName: string,
-    lastName: string,
-    gender: 'male' | 'female',
-    birthDate: string,
-    maritalStatus: 'single' | 'married',
-    phone: string,
-    role: 'admin' | 'user'
-}
+// type User = {
+//     id: number,
+//     username: string,
+//     email: string,
+//     firstName: string,
+//     lastName: string,
+//     gender: 'male' | 'female',
+//     birthDate: string,
+//     maritalStatus: 'single' | 'married',
+//     phone: string,
+//     role: 'admin' | 'user'
+// }
 type UserStoreState = {
-    user: UserType | null,
-    login: (data: UserType) => void;
+    user: User | null,
+    isLogged: boolean,
+    login: (data: User) => void;
     logout: () => void;
 
 }
@@ -24,11 +26,12 @@ export const useUserStore = create<UserStoreState>()(
     persist(
         (set) => ({
             user: null,
+            isLogged: false,
             login(data) {
-                set({ user: data })
+                set({ user: data, isLogged: true })
             },
             logout() {
-                set({ user: null })
+                set({ user: null, isLogged: false })
             },
         }),
         {
@@ -37,6 +40,7 @@ export const useUserStore = create<UserStoreState>()(
     )
 )
 
-export const SelectUser = (s: any) => s.user;
-export const SelectLogin = (s: any) => s.login;
-export const SelectLogout = (s: any) => s.logout;
+export const selectUser = (s: any) => s.user;
+export const selectIsLogged = (s: any) => s.isLogged;
+export const selectLogin = (s: any) => s.login;
+export const selectLogout = (s: any) => s.logout;

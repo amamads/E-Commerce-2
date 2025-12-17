@@ -1,14 +1,16 @@
 export default interface User {
-    id: number,
+    id: string,
     username: string,
     email: string,
     password: string,
     firstName: string,
     lastName: string,
-    gender: 'male' | 'female',
-    birthDate: string,
-    maritalStatus: 'single' | 'married',
-    phone: string,
-    role: 'admin' | 'user'
-
+    gender: string,
+    birthDate: Date | null,
+    maritalStatus: string,
+    phone: string | null,
+    role: string
 }
+// gender: 'male' | 'female',
+// maritalStatus: 'single' | 'married',
+// role: 'admin' | 'user'

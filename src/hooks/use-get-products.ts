@@ -5,7 +5,7 @@ import { useQuery } from "@tanstack/react-query";
 export default function useGetProducts() {
     return useQuery<Product[]>({
         queryKey: ['products'],
-        queryFn: () => productsApi.get(''),
-        staleTime:5000
+        queryFn: async () => (await productsApi.get('')).data,
+        staleTime: 5000
     })
 }
