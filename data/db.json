@@ -392,7 +392,7 @@
     {
       "id": "1f7d2f0e-7b65-4f2e-8f41-9d3c9bde0a11",
       "username": "user01",
-      "email": "user01@test.com",
+      "email": "user011@test.com",
       "password": "12345678",
       "firstName": "Ali",
       "lastName": "Ahmadi",
@@ -405,7 +405,7 @@
     {
       "id": "4cdb28b2-9d5b-4b39-bc45-1a8c9f64f212",
       "username": "user02",
-      "email": "user02@test.com",
+      "email": "yahohoho@test.com",
       "password": "12345678",
       "firstName": "Sara",
       "lastName": "Karimi",
@@ -414,19 +414,6 @@
       "maritalStatus": "married",
       "role": "admin",
       "birthDate": "1995-07-21T00:00:00.000Z"
-    },
-    {
-      "id": "b7a61e4c-4b14-4d92-8b2a-2a47d34cb3b3",
-      "username": "user03",
-      "email": "user03@test.com",
-      "password": "12345678",
-      "firstName": "Reza",
-      "lastName": "Hosseini",
-      "phone": "09190000003",
-      "gender": "male",
-      "maritalStatus": "single",
-      "role": "user",
-      "birthDate": "2000-11-05T00:00:00.000Z"
     },
     {
       "id": "6a9a6c10-14a2-4f5f-9e17-7c7f8a1e3b44",
@@ -501,7 +488,7 @@
       "firstName": "Amir",
       "lastName": "Salehi",
       "phone": "09190000009",
-      "gender": "male",
+      "gender": "female",
       "maritalStatus": "married",
       "role": "admin",
       "birthDate": "1993-04-27T00:00:00.000Z"

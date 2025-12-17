@@ -29,9 +29,9 @@ export const Cart = () => {
     return (
         <Card>
             <CardTitle className="text-center text-3xl uppercase text-primary">Cart</CardTitle>
-            <CardContent className='grid gap-5'>
-                <LoadingProducts />
-            </CardContent>
-        </Card>
+            <CardContent className='grid gap-5  xl:grid-cols-4 md:grid-cols-2'>
+            <LoadingProducts />
+        </CardContent>
+        </Card >
     )
 }

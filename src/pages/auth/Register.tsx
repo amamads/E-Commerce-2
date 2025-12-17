@@ -8,7 +8,7 @@ import { zodResolver } from '@hookform/resolvers/zod'
 import { Select, SelectItem, SelectTrigger, SelectContent, SelectValue } from '@/components/ui/select';
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { ChevronDownIcon } from 'lucide-react';
-import CalendarWithSelection from '@/pages/auth/Register/calendar';
+import CalendarWithSelection from '@/components/calendar';
 import useGetUsers from '@/hooks/use-get-users';
 import isMobilePhone from 'validator/lib/isMobilePhone'
 import { useMemo } from 'react';
@@ -99,9 +99,9 @@ export const Register = () => {
             <Form {...form}>
                 <form
                     onSubmit={form.handleSubmit(formOnSubmit)}
-                    className="grid gap-5 px-7"
+                    className="grid gap-5 px-7 lg:grid-cols-2"
                 >
-                    <CardTitle className="text-center text-4xl">REGISTER</CardTitle>
+                    <CardTitle className="text-center text-4xl lg:col-span-2">REGISTER</CardTitle>
 
                     <FormField
                         control={control}
@@ -182,7 +182,7 @@ export const Register = () => {
                         )}
                     />
 
-                    <div className='grid grid-cols-2 gap-y-5 gap-x-3'>
+                    <div className='grid grid-cols-2 lg:grid-cols-4 gap-y-5 gap-x-3 lg:col-span-2'>
                         <FormField
                             control={control}
                             name="gender"
@@ -292,7 +292,7 @@ export const Register = () => {
                     </div>
 
 
-                    <Button type="submit" className="text-lg">
+                    <Button type="submit" className="text-lg lg:col-span-2">
                         {isSubmitting ? 'submitting...' : "submit"}
                     </Button>
                 </form>

@@ -29,7 +29,7 @@ export const Login = () => {
   const form = useForm<RegisterFormFieldes>({
     resolver: zodResolver(schema),
     defaultValues: {
-      username: "amamads",
+      username: "user21",
       password: "12345678",
     }
   })
@@ -53,8 +53,7 @@ export const Login = () => {
   if (userIsLogged) return <LogoutComponent title='login' />
 
   return (
-    <Card>
-
+    <Card className='mx-auto md:w-2/3 lg:w-1/2 '>
       <Form {...form}>
         <form
           onSubmit={form.handleSubmit(formOnSubmit)}

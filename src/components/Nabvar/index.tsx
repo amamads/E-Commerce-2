@@ -6,6 +6,7 @@ import { Link, useNavigate } from 'react-router'
 import { ROUTES } from '@/router'
 import { motion } from 'motion/react'
 import CartPopover from './CartPopover'
+import NavTabs from './NavTabs'
 
 const LinkMotion = motion(Link);
 
@@ -25,7 +26,17 @@ export function Navbar() {
                 >
                     AMS
                 </LinkMotion>
-                <SelectBox />
+                <div className='md:hidden'>
+                    <SelectBox />
+                </div>
+                <div className='hidden md:block'>
+                    <NavTabs />
+                </div>
+            </div>
+
+
+
+            <div className='flex items-center gap-1'>
                 <Button
                     onClick={() => {
                         userIsLogged
@@ -35,11 +46,6 @@ export function Navbar() {
                 >
                     {userIsLogged ? user.username : 'login'}
                 </Button>
-            </div>
-
-
-
-            <div className='flex items-center gap-1'>
                 <CartPopover />
 
                 <ThemeDropdown />

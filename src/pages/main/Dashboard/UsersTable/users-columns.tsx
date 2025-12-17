@@ -1,9 +1,10 @@
 import { Button } from "@/components/ui/button";
 import type User from "@/types/user"
 import { type ColumnDef } from "@tanstack/react-table"
-import { Eye, EyeOff } from "lucide-react";
+import { Cog, Eye, EyeOff } from "lucide-react";
 import { useState } from "react";
-import EditDialog from "./EditDialog";
+import EditDialog from "./EditUserDialog";
+import OptionsDropdown from "./optionsDropdown";
 
 
 export const usersColumns: ColumnDef<User>[] = [
@@ -72,12 +73,8 @@ export const usersColumns: ColumnDef<User>[] = [
         }
     },
     {
-        id: 'edit',
-        header: 'edit',
-        cell: ({ row }) => <EditDialog user={row.original} />,
-        // cell: ({ row }) => {
-        //     console.log(row.original);
-        // },
-
+        id: 'options',
+        header: () => <Cog className="size-5" />,
+        cell: ({ row }) => <OptionsDropdown user={row.original} />
     }
 ]

@@ -8,7 +8,7 @@ export default function useAddUser() {
       mutationFn: (data) => usersApi.post('', data),
       onSuccess(data) {
          queryClient.invalidateQueries({ queryKey: ['users'] })
-         console.log(data);
+         // console.log(data);
       }
    })
 }

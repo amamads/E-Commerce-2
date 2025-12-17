@@ -20,7 +20,7 @@ export const PLP = () => {
     return (
         <Card>
             <CardTitle className="text-center text-3xl uppercase text-primary">Product list</CardTitle>
-            <CardContent className='grid gap-5'>
+            <CardContent className='grid gap-5 xl:grid-cols-4 md:grid-cols-2'>
                 <LoadingProducts />
             </CardContent>
         </Card>
