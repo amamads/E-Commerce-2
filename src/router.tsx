@@ -1,7 +1,7 @@
 import App from './App'
 import { createBrowserRouter } from 'react-router'
 import { AuthLayout, MainLayout } from './layouts';
-import { Dashboard, Home, Login, NotFindPage, PDP, PLP, Register } from './pages';
+import {  Home, Login, NotFindPage, PDP, PLP, Register } from './pages';
 import { Cart } from './features/cart/pages/Cart.page.tsx';
 
 export const ROUTES = {
@@ -30,7 +30,7 @@ const router = createBrowserRouter([
                     { index: true, element: <Home /> },
                     { path: ROUTES.main.PDP, element: <PDP /> },
                     { path: ROUTES.main.PLP, element: <PLP /> },
-                    { path: ROUTES.main.dashboard, element: <Dashboard /> },
+                    // { path: ROUTES.main.dashboard, element: <Dashboard /> },
                     { path: ROUTES.main.cart, element: <Cart /> },
                 ]
             },

@@ -1,6 +1,6 @@
 export * from '../features/auth/pages/Login.page'
 export * from '../features/auth/pages/Register.page'
-export * from './main/Dashboard'
+// export * from './main/Dashboard'
 export * from '../features/home/pages/Home.page'
 export * from './main/PDP'
 export * from './main/PLP'

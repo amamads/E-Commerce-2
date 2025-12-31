@@ -85,8 +85,7 @@ const createSchema = (usernames?: string[]) =>
       .min(2)
       .regex(/^[A-Za-z\s]+$/, "Only letters are allowed"),
     lastName: z
-      .string()
-      .min(2)
+      .string()      .min(2)
       .regex(/^[A-Za-z\s]+$/, "Only letters are allowed"),
     phone: z
       .string()
