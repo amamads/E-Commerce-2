@@ -1,5 +1,11 @@
-import { Outlet } from 'react-router'
+import { Navbar } from "@/components";
+import { Outlet } from "react-router";
 
 export const MainLayout = () => {
-    return <Outlet />
-}
+  return (
+    <>
+      {/* <Navbar /> */}
+      <Outlet />
+    </>
+  );
+};

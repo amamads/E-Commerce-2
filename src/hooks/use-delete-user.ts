@@ -1,4 +1,4 @@
-import usersApi from "@/api/users";
+import usersApi from "@/services/users-api";
 import type User from "@/types/user";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 

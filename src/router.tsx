@@ -1,7 +1,8 @@
 import App from './App'
 import { createBrowserRouter } from 'react-router'
 import { AuthLayout, MainLayout } from './layouts';
-import { Cart, Dashboard, Home, Login, NotFindPage, PDP, PLP, Register } from './pages';
+import { Dashboard, Home, Login, NotFindPage, PDP, PLP, Register } from './pages';
+import { Cart } from './features/cart/pages/Cart';
 
 export const ROUTES = {
     default: { home: '/' },

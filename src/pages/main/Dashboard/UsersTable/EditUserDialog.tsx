@@ -11,7 +11,7 @@ import { Select, SelectItem, SelectTrigger, SelectContent, SelectValue } from '@
 import { Popover, PopoverContent, PopoverTrigger } from '@/components/ui/popover';
 import { ChevronDownIcon } from 'lucide-react';
 import CalendarWithSelection from '@/components/calendar';
-import useGetUsers from '@/hooks/use-get-users';
+import useGetUsers from '@/features/auth/hooks/use-get-users';
 import isMobilePhone from 'validator/lib/isMobilePhone'
 import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router';

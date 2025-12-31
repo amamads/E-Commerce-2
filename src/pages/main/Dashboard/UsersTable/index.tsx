@@ -12,7 +12,7 @@ import {
     getFilteredRowModel,
     getPaginationRowModel
 } from "@tanstack/react-table"
-import useGetUsers from '@/hooks/use-get-users'
+import useGetUsers from '@/features/auth/hooks/use-get-users'
 import { usersColumns } from './users-columns'
 import type User from '@/types/user'
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card'

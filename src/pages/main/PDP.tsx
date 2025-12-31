@@ -1,5 +1,5 @@
 import { Card } from '@/components/ui/card'
-import useGetProducts from '@/hooks/use-get-products'
+import useGetProducts from '@/features/cart/hooks/use-get-products'
 import { useParams } from 'react-router'
 import { Navigate } from 'react-router-dom'
 import { Badge } from '@/components/ui/badge'
