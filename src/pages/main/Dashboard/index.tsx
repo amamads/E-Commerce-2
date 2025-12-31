@@ -4,7 +4,7 @@ import { useUserStore,selectUser } from '@/store/user-store'
 import type User from '@/types/user';
 import { useNavigate } from 'react-router';
 import { Navigate } from 'react-router-dom'
-import UsersTable from './UsersTable';
+import UsersTable from '../../../features/dashboard/components/organisms/';
 
 
 export const Dashboard = () => {

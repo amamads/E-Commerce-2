@@ -4,7 +4,7 @@ import { EllipsisVertical, Trash2 } from 'lucide-react'
 import React from 'react'
 import EditUserDialog from './EditUserDialog'
 import type User from '@/types/user'
-import DeleteUserDialog from './DeleteUserDialog'
+import DeleteUserDialog from '../molecules/DeleteUserDialog'
 
 export default function OptionsDropdown({ user }: { user: User }) {
     const id = user.id

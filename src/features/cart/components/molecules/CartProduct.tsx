@@ -1,3 +1,4 @@
+import ItemBtns from '@/components/ItemBtns';
 import RateStars from '@/components/RateStars';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -5,9 +6,8 @@ import { Card } from '@/components/ui/card';
 import { ROUTES } from '@/router';
 import type Product from '@/types/product';
 import { Link } from 'react-router';
-import ItemBtns from '../../../../components/ItemBtns';
 
-export default function Item({ product: {
+export default function CartProduct({ product: {
     id,
     title,
     price,

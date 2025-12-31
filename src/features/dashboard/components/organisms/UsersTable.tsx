@@ -1,26 +1,25 @@
-import React, { useState } from 'react'
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import useGetUsers from '@/features/auth/hooks/use-get-users'
+import type User from '@/types/user'
 import type {
-    VisibilityState,
     RowSelectionState,
+    VisibilityState,
 } from '@tanstack/react-table'
 import {
+    type ColumnFiltersState,
     getCoreRowModel,
+    getFilteredRowModel,
+    getPaginationRowModel,
     getSortedRowModel,
     type SortingState,
-    useReactTable,
-    type ColumnFiltersState,
-    getFilteredRowModel,
-    getPaginationRowModel
+    useReactTable
 } from "@tanstack/react-table"
-import useGetUsers from '@/features/auth/hooks/use-get-users'
-import { usersColumns } from './users-columns'
-import type User from '@/types/user'
-import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card'
-import SearchInput from './SearchInput'
-import Table from './Table'
-import { ViewColumnsPopover } from './ViewColumnsPopover'
-import PaginationBtns from './PaginationBtns'
-import Footer from './Fotter'
+import { useState } from 'react'
+import Footer from '../molecules/Footer'
+import SearchInput from '../UsersTable/SearchInput'
+import Table from '../UsersTable/Table'
+import { usersColumns } from '../UsersTable/users-columns'
+import { ViewColumnsPopover } from '../UsersTable/ViewColumnsPopover'
 
 export default function UsersTable() {
     const { data: users, isLoading, isError, error } = useGetUsers();

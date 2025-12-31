@@ -1,15 +1,13 @@
-import React from 'react'
 import {
-    Table as TableEl,
     TableBody,
-    TableCaption,
     TableCell,
+    Table as TableEl,
     TableHead,
     TableHeader,
     TableRow
 } from '@/components/ui/table'
-import { flexRender, type Table as TableType } from '@tanstack/react-table'
 import type User from '@/types/user'
+import { flexRender, type Table as TableType } from '@tanstack/react-table'
 
 export default function Table({ table }: { table: TableType<User> }) {
     // export default function Table({ table }: any) {

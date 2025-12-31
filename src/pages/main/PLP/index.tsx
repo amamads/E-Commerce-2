@@ -1,5 +1,5 @@
 import { Card, CardContent, CardTitle } from '@/components/ui/card'
-import useGetProducts from '@/features/cart/hooks/use-get-products'
+import useGetProducts from '@/hooks/use-get-products'
 import React from 'react'
 import Item from './Item';
 

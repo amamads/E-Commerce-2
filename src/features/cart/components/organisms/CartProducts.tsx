@@ -1,7 +1,7 @@
-import Item from "./Item";
+import CartProduct from "../molecules/CartProduct";
 import type Product from "@/types/product";
 
-export default function loadingProducts({
+export default function CartProducts({
   isLoading,
   isError,
   products,
@@ -21,7 +21,7 @@ export default function loadingProducts({
   return (
     <>
       {products?.map((product) => (
-        <Item key={product.id} product={product} />
+        <CartProduct key={product.id} product={product} />
       ))}
     </>
   );

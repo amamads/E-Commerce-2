@@ -11,9 +11,8 @@ import {
     AlertDialogTitle,
     AlertDialogTrigger,
 } from "@/components/ui/alert-dialog"
-import type User from '@/types/user'
-import { Trash2 } from 'lucide-react'
 import useDeleteUser from '@/hooks/use-delete-user'
+import { Trash2 } from 'lucide-react'
 
 export default function DeleteUserDialog({ id }: { id: string }) {
     const { mutate: deleteUser } = useDeleteUser();
