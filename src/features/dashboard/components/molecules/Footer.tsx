@@ -7,7 +7,7 @@ import {
 } from "@/components/ui/select";
 import type User from "@/types/user";
 import type { Table as TableType } from "@tanstack/react-table";
-import PaginationBtns from "../UsersTable/PaginationBtns";
+import PaginationBtns from "./PaginationBtns";
 import { CardFooter } from "@/components/ui/card";
 
 export default function Footer({ table }: { table: TableType<User> }) {

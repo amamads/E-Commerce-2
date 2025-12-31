@@ -1,6 +1,5 @@
 import { CardTitle } from "@/components/ui/card";
 import { Form, FormDescription } from "@/components/ui/form";
-import FormTextInput from "../molecules/FormTextInput";
 import { Button } from "@/components/ui/button";
 import { ROUTES } from "@/router";
 import { useUserStore, selectIsLogged, selectLogin } from "@/store/user-store";
@@ -11,6 +10,7 @@ import { useNavigate } from "react-router";
 import useGetUsers from "../../hooks/use-get-users";
 import LogoutComponent from "../molecules/LogoutComponent";
 import { loginSchema, type LoginFormFieldes } from "../../schemas/login.schema";
+import FormTextInput from "@/components/UserForm/molecules/FormTextInput";
 
 export const LoginForm = () => {
   const userIsLogged = useUserStore(selectIsLogged);

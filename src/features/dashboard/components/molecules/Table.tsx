@@ -10,7 +10,6 @@ import type User from '@/types/user'
 import { flexRender, type Table as TableType } from '@tanstack/react-table'
 
 export default function Table({ table }: { table: TableType<User> }) {
-    // export default function Table({ table }: any) {
     return (
         <TableEl>
             <TableHeader>

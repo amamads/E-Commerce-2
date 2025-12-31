@@ -1,10 +1,9 @@
 import { Button } from '@/components/ui/button'
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuSeparator, DropdownMenuTrigger } from '@/components/ui/dropdown-menu'
-import { EllipsisVertical, Trash2 } from 'lucide-react'
-import React from 'react'
-import EditUserDialog from './EditUserDialog'
 import type User from '@/types/user'
-import DeleteUserDialog from '../molecules/DeleteUserDialog'
+import { EllipsisVertical } from 'lucide-react'
+import DeleteUserDialog from './DeleteUserDialog'
+import EditUserDialog from './EditUserDialog'
 
 export default function OptionsDropdown({ user }: { user: User }) {
     const id = user.id

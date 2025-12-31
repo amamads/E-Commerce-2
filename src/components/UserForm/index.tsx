@@ -1,25 +1,36 @@
 import { Button } from "@/components/ui/button";
 import { CardTitle } from "@/components/ui/card";
 import { Form } from "@/components/ui/form";
-import { type UseFormReturn } from "react-hook-form";
-import BirthDatePicker from "./BirthDatePicker";
-import FormSelectInput from "./FormSelectInput";
-import FormTextInput from "./FormTextInput";
-import { genderStatus, maritalStatus, roleStatus, type UserFormFieldes } from "./schema";
+import type { RegisterFormFieldes } from "@/features/auth/schemas/register-schema";
+import useUserForm from "./hooks/use-user-form";
+import BirthDatePicker from "./molecules/BirthDatePicker";
+import FormSelectInput from "./molecules/FormSelectInput";
+import FormTextInput from "./molecules/FormTextInput";
+import {
+  genderStatus,
+  maritalStatus,
+  roleStatus,
+  type UserFormFieldes,
+} from "./schema/schema";
 
 interface UserFormProps {
-  form: UseFormReturn<UserFormFieldes>;
+  // form: UseFormReturn<UserFormFieldes>;
   onSubmit: (data: UserFormFieldes) => void;
   buttonLabels: {
     idle: string;
     loading: string;
   };
+  defaultValues: Partial<RegisterFormFieldes>;
+  usernames: string[]|undefined;
 }
 export default function UserForm({
-  form,
+  // form,
   onSubmit,
   buttonLabels,
+  defaultValues,
+  usernames,
 }: UserFormProps) {
+  const form = useUserForm(defaultValues, usernames);
   return (
     <Form {...form}>
       <form

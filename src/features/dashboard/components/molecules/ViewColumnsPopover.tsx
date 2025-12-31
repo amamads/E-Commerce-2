@@ -1,8 +1,8 @@
-import { DropdownMenu, DropdownMenuCheckboxItem, DropdownMenuContent, DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
 import { Button } from "@/components/ui/button";
+import { DropdownMenu, DropdownMenuCheckboxItem, DropdownMenuContent, DropdownMenuLabel, DropdownMenuSeparator, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
+import type User from "@/types/user";
 import type { Table as TableType } from "@tanstack/react-table";
 import { Columns3 } from "lucide-react";
-import type User from "@/types/user";
 
 export const ViewColumnsPopover = ({ table }: { table: TableType<User> }) => {
     const dropdownColumnsIds = [
