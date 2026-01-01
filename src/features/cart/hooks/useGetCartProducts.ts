@@ -1,9 +1,9 @@
-import useGetProducts from "@/hooks/use-get-products";
+import useGetProducts from "@/features/product/pages/hooks/use-get-products";
 import {
   useCartStore,
   selectItems,
   type CartStoreItem,
-} from "@/store/cart-store";
+} from "@/stores/cart-store";
 
 export default function useGetCartProducts() {
   const cartItem = useCartStore(selectItems) as CartStoreItem[];

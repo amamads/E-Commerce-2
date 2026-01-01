@@ -1,5 +1,5 @@
 import { ROUTES } from '@/router';
-import { selectUser, useUserStore } from '@/store/user-store';
+import { selectUser, useUserStore } from '@/stores/user-store';
 import type User from '@/types/user';
 import { Navigate } from 'react-router-dom';
 import UsersTable from '../components/organisms/UsersTable';

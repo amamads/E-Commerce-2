@@ -2,7 +2,7 @@ import { CardTitle } from "@/components/ui/card";
 import { Form, FormDescription } from "@/components/ui/form";
 import { Button } from "@/components/ui/button";
 import { ROUTES } from "@/router";
-import { useUserStore, selectIsLogged, selectLogin } from "@/store/user-store";
+import { useUserStore, selectIsLogged, selectLogin } from "@/stores/user-store";
 import type User from "@/types/user";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";

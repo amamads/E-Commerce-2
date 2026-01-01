@@ -1,6 +1,6 @@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { ROUTES } from '@/router'
-import { useUserStore, selectUser } from '@/store/user-store'
+import { useUserStore, selectUser } from '@/stores/user-store'
 import type User from '@/types/user'
 import { useLocation, useNavigate } from 'react-router'
 const NavTabs = () => {

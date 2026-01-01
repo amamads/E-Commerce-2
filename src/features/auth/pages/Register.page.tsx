@@ -1,5 +1,5 @@
 import { Card } from "@/components/ui/card";
-import { selectIsLogged, useUserStore } from "@/store/user-store";
+import { selectIsLogged, useUserStore } from "@/stores/user-store";
 import RegisterForm from "../components/organisms/RegisterForm";
 import LogoutComponent from "../components/molecules/LogoutComponent";
 

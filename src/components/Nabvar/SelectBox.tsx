@@ -1,6 +1,6 @@
 import { Select, SelectContent, SelectGroup, SelectItem, SelectLabel, SelectTrigger, SelectValue } from '../ui/select'
 import { ROUTES } from '@/router'
-import { selectUser, useUserStore } from '@/store/user-store';
+import { selectUser, useUserStore } from '@/stores/user-store';
 import type User from '@/types/user';
 import { useLocation, useNavigate } from 'react-router'
 

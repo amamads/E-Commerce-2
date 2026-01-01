@@ -2,7 +2,7 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import UserForm from "@/components/UserForm";
 import type { UserFormFieldes } from "@/components/UserForm/schema/schema";
 import useGetUsers from "@/features/auth/hooks/use-get-users";
-import useEditUser from "@/hooks/use-edit-user";
+import useEditUser from "@/features/product/pages/hooks/use-edit-user";
 import type User from "@/types/user";
 import type { Dispatch, SetStateAction } from "react";
 

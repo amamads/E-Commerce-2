@@ -1,4 +1,4 @@
-import { selectAddItem, selectDecreaseQty, selectIncreaseQty, selectRemoveItem, useCartStore } from "@/store/cart-store"
+import { selectAddItem, selectDecreaseQty, selectIncreaseQty, selectRemoveItem, useCartStore } from "@/stores/cart-store"
 import { MinusIcon, PlusIcon, Trash } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { constructNow } from "date-fns"

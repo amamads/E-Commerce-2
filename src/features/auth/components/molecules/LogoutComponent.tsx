@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button'
 import { Card, CardTitle } from '@/components/ui/card'
-import { selectLogout, useUserStore } from '@/store/user-store'
+import { selectLogout, useUserStore } from '@/stores/user-store'
 
 export default function LogoutComponent({ title }: { title: string }) {
     const logout = useUserStore(selectLogout)

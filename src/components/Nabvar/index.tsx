@@ -1,7 +1,7 @@
 import ThemeDropdown from './ThemeDropdown'
 import SelectBox from './SelectBox'
 import { Button } from '../ui/button'
-import { selectIsLogged, selectUser, useUserStore } from '@/store/user-store'
+import { selectIsLogged, selectUser, useUserStore } from '@/stores/user-store'
 import { Link, useNavigate } from 'react-router'
 import { ROUTES } from '@/router'
 import { motion } from 'motion/react'
